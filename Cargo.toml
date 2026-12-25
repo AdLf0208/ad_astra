@@ -1,0 +1,9 @@
+[package]
+name = "mod-ad-astra"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+description = "Ad Astra for Horizon: wrench and pipe connection-mode cycling"
+
+[dependencies]
+horizon-mod-api = { path = ".horizon/sdk/api/crates/horizon-mod-api" }

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "ad_astra:desh_fluid_pipe"
+        }
+      ]
+    }
+  ],
+  "random_sequence": "ad_astra:blocks/desh_fluid_pipe"
+}

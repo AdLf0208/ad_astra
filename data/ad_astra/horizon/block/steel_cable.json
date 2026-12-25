@@ -1,0 +1,74 @@
+{
+  "template": "minecraft:stone",
+  "properties": {
+    "hardness": 3.0,
+    "explosion_resistance": 6.0,
+    "requires_tool": true,
+    "sounds": "minecraft:iron_block"
+  },
+  "state_properties": {
+    "connected_down": {
+      "type": "enum",
+      "values": [
+        "none",
+        "normal",
+        "insert",
+        "extract"
+      ]
+    },
+    "connected_up": {
+      "type": "enum",
+      "values": [
+        "none",
+        "normal",
+        "insert",
+        "extract"
+      ]
+    },
+    "connected_north": {
+      "type": "enum",
+      "values": [
+        "none",
+        "normal",
+        "insert",
+        "extract"
+      ]
+    },
+    "connected_east": {
+      "type": "enum",
+      "values": [
+        "none",
+        "normal",
+        "insert",
+        "extract"
+      ]
+    },
+    "connected_south": {
+      "type": "enum",
+      "values": [
+        "none",
+        "normal",
+        "insert",
+        "extract"
+      ]
+    },
+    "connected_west": {
+      "type": "enum",
+      "values": [
+        "none",
+        "normal",
+        "insert",
+        "extract"
+      ]
+    }
+  },
+  "default_state": {
+    "connected_down": "none",
+    "connected_up": "none",
+    "connected_north": "none",
+    "connected_east": "none",
+    "connected_south": "none",
+    "connected_west": "none"
+  },
+  "item": true
+}

@@ -1,0 +1,16 @@
+id = "ad_astra"
+name = "Ad Astra"
+version = "0.1.0"
+description = """The Ad Astra wrench and pipe connection-mode cycling: cycle a pipe face between none, normal, insert and extract with the wrench."""
+authors = ["Terrarium Earth (upstream)", "Horizon native mod contributors"]
+api = "0.2"
+side = "both"
+capabilities = ["registries"]
+license = "MIT"
+homepage = "https://github.com/terrarium-earth/Ad-Astra"
+issues = "https://github.com/terrarium-earth/Ad-Astra/issues"
+
+[native]
+game = "26.4.1"
+horizon = "ee172b7b26ebc080a62d0914363e5e3c4de68c84"
+mixins = "4b21053b491513f3991272cca1898e39889de06c"

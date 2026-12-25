@@ -1,0 +1,9 @@
+{
+  "title": "Ad Astra",
+  "icon": "ad_astra:wrench",
+  "items": [
+    "ad_astra:wrench",
+    "ad_astra:steel_cable",
+    "ad_astra:desh_fluid_pipe"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "ad_astra:steel_cable"
+        }
+      ]
+    }
+  ],
+  "random_sequence": "ad_astra:blocks/steel_cable"
+}
